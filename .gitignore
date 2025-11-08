@@ -1,0 +1,23 @@
+# Assignment 1 .gitignore
+
+# Node modules (if students run any scripts)
+node_modules/
+npm-debug.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Don't ignore student solutions
+!module-*/
+!SUBMISSION.md
